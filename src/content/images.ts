@@ -23,6 +23,7 @@ import blogNoInsuranceCoverImg from "@/assets/images/blog-no-dental-insurance-co
 import blogVisitFrequencyCoverImg from "@/assets/images/blog-dental-visit-frequency-cover.jpg";
 import blogXrayIntervalsChartImg from "@/assets/images/blog-dental-xray-intervals-chart.jpg";
 import blogGumDiseaseCoverImg from "@/assets/images/blog-signs-of-gum-disease-cover.jpg";
+import blogGumDiseaseStagesImg from "@/assets/images/blog-gum-disease-stages-infographic.jpg";
 
 /**
  * Image registry. Every photo on the site is listed here with its source and licence,
@@ -206,6 +207,17 @@ export const images = {
     alt: "Close-up of front teeth showing healthy gums, gingivitis and periodontitis, beside the title Signs of Gum Disease: Which Stage You're At, and What's Still Reversible",
     brief: "Cover banner: Signs of Gum Disease",
     position: "50% 20%",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in docs/seo-content/08 Blog/01 Posts/06 - Signs of Gum Disease.zip",
+      downloaded: "2026-12-07",
+    },
+  },
+  /* One-letter fix in the supplied file: its panel 2 caption read "swolien"; the "l" beside it was copied over the "i" */
+  blogGumDiseaseStages: {
+    src: blogGumDiseaseStagesImg,
+    alt: "Infographic showing the four stages of gum disease and which stages are still reversible",
+    brief: "Infographic: the four stages of gum disease, reversible and not",
     source: {
       provider: "content-team",
       licence: "Supplied by the SEO team in docs/seo-content/08 Blog/01 Posts/06 - Signs of Gum Disease.zip",

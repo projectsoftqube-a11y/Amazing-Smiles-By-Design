@@ -290,7 +290,10 @@
   font-weight: 700;
 }
 
+/* Padding keeps the link's own box at least 24px tall; the negative margin cancels it in the grid */
 .postTitle {
+  padding-block: 0.25rem;
+  margin-block: -0.25rem;
   color: var(--navy-800);
   font-family: var(--font-serif);
   font-size: var(--step-h4);

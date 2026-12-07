@@ -730,6 +730,16 @@
     display: block;
   }
 
+  /* Column headers stay for screen readers only; each cell shows its own label instead */
+  .stack .table thead th {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
   .stack .table tbody {
     display: grid;
     gap: 0.75rem;

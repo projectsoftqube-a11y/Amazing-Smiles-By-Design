@@ -5,8 +5,8 @@ import type { BlogPostContent } from "@/content/blog-post";
  * Disease.zip (Botfinity). Meta title/description are the package's "best" picks (PART 14);
  * heading levels follow PART 4, with "&" in headings (client rule). US spelling, straight
  * quotes; the doc's snippet, visual-slot and CTA markers are dev notes, not copy.
- * The supplied stages infographic is left out: it misspells "swollen" ("swolien") and carries
- * "Panel 1 —" design labels. The same stages ship as the HTML table below.
+ * The supplied stages infographic sits after the stage table, where the doc places it; its
+ * "swolien" typo was corrected in the image file (see images.ts).
  */
 export const signsOfGumDisease: BlogPostContent = {
   "slug": "signs-of-gum-disease",
@@ -205,6 +205,10 @@ export const signsOfGumDisease: BlogPostContent = {
         {
           "kind": "p",
           "text": "Reading a table isn't a diagnosis. Two people with identical symptoms can be at different stages, and the only way to know is to have the pockets measured."
+        },
+        {
+          "kind": "figure",
+          "image": "blogGumDiseaseStages"
         }
       ]
     },
