@@ -1,4 +1,5 @@
 import { Icon } from "@/components/ui/Icon";
+import { Rich } from "@/components/ui/Rich";
 import styles from "./Faq.module.css";
 
 type FaqProps = {
@@ -36,7 +37,8 @@ export function Faq({ id, title, items, eyebrow = "Questions" }: FaqProps) {
                 </span>
               </summary>
               <div className={styles.answer}>
-                <p>{item.answer}</p>
+                {/* Blog FAQ answers carry inline [label](/path) links; faqPage() strips them for the schema */}
+                <p>{item.answer.includes("](") ? <Rich text={item.answer} /> : item.answer}</p>
               </div>
             </details>
           ))}

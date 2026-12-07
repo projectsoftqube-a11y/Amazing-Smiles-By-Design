@@ -293,6 +293,32 @@
   scroll-margin-top: calc(var(--header-h) + 1.5rem);
 }
 
+/* Paragraphs between the takeaways and the first H2 */
+.intro {
+  display: grid;
+  gap: var(--space-s);
+}
+
+/* Infographic from the post doc; the same data also ships as an HTML table */
+.figure {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.figureImg {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+
+.figcaption {
+  color: var(--slate-600);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
 .h2 {
   font-size: clamp(1.625rem, 1.35rem + 1.1vw, 2.375rem); /* 26 → 38 */
   line-height: 1.2;

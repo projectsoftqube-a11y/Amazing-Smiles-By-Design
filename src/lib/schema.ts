@@ -500,7 +500,8 @@ export function faqPage({ path, items }: { path: string; items: { question: stri
     mainEntity: items.map((item) => ({
       "@type": "Question",
       name: item.question,
-      acceptedAnswer: { "@type": "Answer", text: item.answer },
+      // Inline [label](/path) links become their label: the schema text matches the visible words
+      acceptedAnswer: { "@type": "Answer", text: item.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") },
     })),
   };
 }

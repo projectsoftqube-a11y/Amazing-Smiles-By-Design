@@ -145,6 +145,16 @@ export function BlogPost({ post, breadcrumb, cover }: Props) {
               </ul>
             </div>
 
+            {post.intro?.length ? (
+              <div className={s.intro}>
+                {post.intro.map((text, i) => (
+                  <p key={i} className={s.p} data-reveal="">
+                    <Rich text={text} />
+                  </p>
+                ))}
+              </div>
+            ) : null}
+
             {post.sections.map((section) => (
               <section key={section.id} className={s.section} aria-labelledby={section.id}>
                 <h2 id={section.id} className={s.h2} data-reveal="">
@@ -337,6 +347,25 @@ function Blocks({ blocks, reveal = true }: { blocks: BlogBlock[]; reveal?: boole
                 <Link href={block.href}>{block.label}</Link>
               </p>
             );
+          case "figure": {
+            const image = images[block.image];
+            return image.src ? (
+              <figure key={i} className={s.figure} data-reveal={r}>
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  sizes="(min-width: 1200px) 760px, (min-width: 768px) 90vw, 100vw"
+                  placeholder="blur"
+                  className={s.figureImg}
+                />
+                {block.caption ? (
+                  <figcaption className={s.figcaption}>
+                    <Rich text={block.caption} />
+                  </figcaption>
+                ) : null}
+              </figure>
+            ) : null;
+          }
         }
       })}
     </>

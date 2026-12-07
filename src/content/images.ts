@@ -20,6 +20,9 @@ import blogVeneersCoverImg from "@/assets/images/blog-porcelain-veneers-last-cov
 import blogImplantCostCoverImg from "@/assets/images/blog-dental-implant-cost-cover.jpg";
 import blogEmergenciesCoverImg from "@/assets/images/blog-dental-emergencies-cover.jpg";
 import blogNoInsuranceCoverImg from "@/assets/images/blog-no-dental-insurance-cover.jpg";
+import blogVisitFrequencyCoverImg from "@/assets/images/blog-dental-visit-frequency-cover.jpg";
+import blogXrayIntervalsChartImg from "@/assets/images/blog-dental-xray-intervals-chart.jpg";
+import blogGumDiseaseCoverImg from "@/assets/images/blog-signs-of-gum-disease-cover.jpg";
 
 /**
  * Image registry. Every photo on the site is listed here with its source and licence,
@@ -169,6 +172,44 @@ export const images = {
       provider: "content-team",
       licence: "Supplied by the SEO team in docs/seo-content/08 Blog/01 Posts/04 - No Dental Insurance in Bensalem.docx",
       downloaded: "2026-10-06",
+    },
+  },
+  /*
+   * Posts 05 and 06 (7 Dec 2026): banners and one infographic from the SEO team's post packages
+   * (HTML export, zips kept in docs/seo-content/08 Blog/01 Posts). Same basis as the covers
+   * above: likely AI-generated, used as the team supplied them. PNGs saved as JPG; the
+   * visit-frequency banner is 16:9, so it is anchored left to keep its title in 3:2 frames.
+   */
+  blogVisitFrequencyCover: {
+    src: blogVisitFrequencyCoverImg,
+    alt: "Model tooth beside a desk calendar with a checkup date marked, next to the title Is Twice a Year Enough? How to Work Out the Right Dental Schedule for You",
+    brief: "Cover banner: Is Twice a Year Enough?",
+    position: "0% 50%",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in docs/seo-content/08 Blog/01 Posts/05 - Is Twice a Year Enough.zip",
+      downloaded: "2026-12-07",
+    },
+  },
+  blogXrayIntervalsChart: {
+    src: blogXrayIntervalsChartImg,
+    alt: "Chart showing ADA and FDA recommended dental X-ray intervals for children, teenagers and adults by cavity risk",
+    brief: "Infographic: recommended bitewing X-ray intervals by age and cavity risk",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in docs/seo-content/08 Blog/01 Posts/05 - Is Twice a Year Enough.zip",
+      downloaded: "2026-12-07",
+    },
+  },
+  blogGumDiseaseCover: {
+    src: blogGumDiseaseCoverImg,
+    alt: "Close-up of front teeth showing healthy gums, gingivitis and periodontitis, beside the title Signs of Gum Disease: Which Stage You're At, and What's Still Reversible",
+    brief: "Cover banner: Signs of Gum Disease",
+    position: "50% 20%",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in docs/seo-content/08 Blog/01 Posts/06 - Signs of Gum Disease.zip",
+      downloaded: "2026-12-07",
     },
   },
   /*

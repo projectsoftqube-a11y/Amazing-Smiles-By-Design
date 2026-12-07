@@ -132,6 +132,8 @@ export const routes: RouteEntry[] = [
   r("/blog/dental-implant-cost-bensalem/", "How Much Do Dental Implants Cost?", "content", true),
   r("/blog/dental-emergencies-what-to-do-first/", "Dental Emergencies: What to Do First", "content", true),
   r("/blog/no-dental-insurance-bensalem/", "No Dental Insurance? How to Afford Care", "content", true),
+  r("/blog/how-often-should-you-see-a-dentist/", "Is Twice a Year Enough?", "content", true),
+  r("/blog/signs-of-gum-disease/", "Signs of Gum Disease", "content", true),
   // Legal (09). Every practice item is filled in (6 Oct 2026); the HIPAA notice PDF button
   // comes back when the practice sends its notice.
   r("/disclaimer/", "Disclaimer", "legal", true),
@@ -154,7 +156,6 @@ const byPath = new Map(routes.map((route) => [route.path, route]));
 export function getRoute(path: string): RouteEntry | undefined {
   return byPath.get(path);
 }
-
 /**
  * Href for an internal link. Unbuilt location pages fall back to /areas-we-serve/
  * (SEO handoff: avoid linking town names to 404s). Every other path is returned

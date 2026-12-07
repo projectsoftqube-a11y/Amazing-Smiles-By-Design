@@ -9,16 +9,16 @@
   "scripts": {
 
   
-  "dev": "next dev",
+  "dev": "node node_modules/next/dist/bin/next dev",
 
   
-  "build": "next build",
+  "build": "node node_modules/next/dist/bin/next build",
 
   
-  "start": "next start",
+  "start": "node node_modules/next/dist/bin/next start",
 
   
-  "lint": "eslint"
+  "lint": "node node_modules/eslint/bin/eslint.js"
 
   },
 

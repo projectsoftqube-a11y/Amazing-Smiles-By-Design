@@ -105,6 +105,16 @@
   max-width: 68ch;
 }
 
+/* Inline links in blog FAQ answers */
+.answer a {
+  color: var(--blue-700);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--ice-300);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
 @media (max-width: 575px) {
   .summary {
     padding: 1rem;
