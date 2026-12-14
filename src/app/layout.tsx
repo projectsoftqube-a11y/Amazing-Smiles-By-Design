@@ -18,7 +18,10 @@ export const metadata: Metadata = {
   formatDetection: { telephone: false },
   // Google Business Profile website verification.
   other: {
-    "business-profile-verification": "fDRFY0PNoUDMPlIA0qIcfEIP9PrCPlSF_5tkwi95l2s",
+    "business-profile-verification": [
+      "fDRFY0PNoUDMPlIA0qIcfEIP9PrCPlSF_5tkwi95l2s",
+      "zNFYP2FoRGf6k-nBfLpsPnHelR_0DCM55HAO4nulu5w",
+    ],
   },
 };
 
