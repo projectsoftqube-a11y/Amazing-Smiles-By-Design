@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: practice.name,
   formatDetection: { telephone: false },
+  // Google Business Profile website verification.
+  other: {
+    "business-profile-verification": "fDRFY0PNoUDMPlIA0qIcfEIP9PrCPlSF_5tkwi95l2s",
+  },
 };
 
 export const viewport: Viewport = {
