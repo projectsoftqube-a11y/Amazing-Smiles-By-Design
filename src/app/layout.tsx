@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { GoogleTagManager } from "@/components/analytics/GoogleTagManager";
 import "lenis/dist/lenis.css";
 import "@/styles/tokens.css";
 import "@/styles/base.css";
@@ -50,6 +51,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SmoothScroll />
         <MotionController />
         <TrackClicks />
+        <GoogleTagManager />
       </body>
     </html>
   );

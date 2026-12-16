@@ -11,8 +11,8 @@ declare global {
 /**
  * Conversion events for local SEO measurement (SEO handoff: call, text, appointment,
  * directions and emergency clicks are tracked separately). Any element with
- * `data-track="<event>"` pushes `{ event }` to window.dataLayer, ready for GTM once
- * it is added after launch. No third-party script is loaded here.
+ * `data-track="<event>"` pushes `{ event }` to window.dataLayer, where the GTM container
+ * (components/analytics/GoogleTagManager) picks it up. No third-party script is loaded here.
  */
 export function TrackClicks() {
   useEffect(() => {
