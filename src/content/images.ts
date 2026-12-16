@@ -24,6 +24,8 @@ import blogVisitFrequencyCoverImg from "@/assets/images/blog-dental-visit-freque
 import blogXrayIntervalsChartImg from "@/assets/images/blog-dental-xray-intervals-chart.jpg";
 import blogGumDiseaseCoverImg from "@/assets/images/blog-signs-of-gum-disease-cover.jpg";
 import blogGumDiseaseStagesImg from "@/assets/images/blog-gum-disease-stages-infographic.jpg";
+import blogToothReplacementCoverImg from "@/assets/images/blog-implants-dentures-bridges-cover.jpg";
+import blogToothReplacementFlowImg from "@/assets/images/blog-tooth-replacement-decision-flow.jpg";
 
 /**
  * Image registry. Every photo on the site is listed here with its source and licence,
@@ -222,6 +224,27 @@ export const images = {
       provider: "content-team",
       licence: "Supplied by the SEO team in docs/seo-content/08 Blog/01 Posts/06 - Signs of Gum Disease.zip",
       downloaded: "2026-12-07",
+    },
+  },
+  blogToothReplacementCover: {
+    src: blogToothReplacementCoverImg,
+    alt: "A dental implant, a partial denture and a dental bridge side by side, beside the title Implants vs Dentures vs Bridges: Start With How Many Teeth You're Missing",
+    brief: "Cover banner: Implants vs Dentures vs Bridges",
+    position: "0% 50%",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in the Implants vs Dentures vs Bridges post package (zip, not stored in the repo)",
+      downloaded: "2026-12-16",
+    },
+  },
+  blogToothReplacementFlow: {
+    src: blogToothReplacementFlowImg,
+    alt: "Flowchart showing which tooth replacement option suits one missing tooth, several in a row, scattered gaps or a full arch",
+    brief: "Infographic: which tooth replacement option suits how many missing teeth",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in the Implants vs Dentures vs Bridges post package (zip, not stored in the repo)",
+      downloaded: "2026-12-16",
     },
   },
   /*

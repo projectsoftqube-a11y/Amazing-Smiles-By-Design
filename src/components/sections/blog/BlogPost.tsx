@@ -292,7 +292,8 @@ function Blocks({ blocks, reveal = true }: { blocks: BlogBlock[]; reveal?: boole
                   <thead>
                     <tr>
                       {block.head.map((cell) => (
-                        <th key={cell} scope="col">
+                        // A blank corner cell (row-label column) still gets a name for screen readers
+                        <th key={cell} scope="col" aria-label={cell ? undefined : "Compared on"}>
                           {cell}
                         </th>
                       ))}

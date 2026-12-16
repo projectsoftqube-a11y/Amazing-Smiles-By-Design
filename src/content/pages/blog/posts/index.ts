@@ -5,14 +5,16 @@ import { dentalEmergenciesFirst } from "./dental-emergencies-what-to-do-first";
 import { dentalImplantCost } from "./dental-implant-cost-bensalem";
 import { porcelainVeneersLast } from "./how-long-do-porcelain-veneers-last";
 import { dentalVisitFrequency } from "./how-often-should-you-see-a-dentist";
+import { implantsVsDenturesVsBridges } from "./implants-vs-dentures-vs-bridges";
 import { noDentalInsurance } from "./no-dental-insurance-bensalem";
 import { signsOfGumDisease } from "./signs-of-gum-disease";
 
 /**
- * Every blog post, newest first (published 7 and 2 Dec, then 18, 16, 11 and 9 Nov 2026).
+ * Every blog post, newest first (published 14, 7 and 2 Dec, then 18, 16, 11 and 9 Nov 2026).
  * A new post: convert its doc into a post file, import it here and add its route in routes.ts.
  */
 const all: BlogPostContent[] = [
+  implantsVsDenturesVsBridges,
   signsOfGumDisease,
   dentalVisitFrequency,
   porcelainVeneersLast,
@@ -26,6 +28,7 @@ export const posts = all.filter((post) => getRoute(post.meta.path)?.published ||
 
 /** Cover photos supplied in the post documents; a post without one shows its code-drawn art */
 export const postCovers: Partial<Record<string, SiteImage>> = {
+  "implants-vs-dentures-vs-bridges": images.blogToothReplacementCover,
   "signs-of-gum-disease": images.blogGumDiseaseCover,
   "how-often-should-you-see-a-dentist": images.blogVisitFrequencyCover,
   "how-long-do-porcelain-veneers-last": images.blogVeneersCover,
