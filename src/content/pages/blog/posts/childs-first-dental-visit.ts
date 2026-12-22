@@ -6,8 +6,8 @@ import type { BlogPostContent } from "@/content/blog-post";
  * package's "best" picks (PART 14); heading levels follow PART 4. Straight quotes; the doc's CTA
  * markers are dev notes, not copy.
  * - The baby-teeth diagram (V4) sits under "Do baby teeth need fillings?", where PART 9 places it.
- * - The supplied photo-style cover of a child is not used: PART 9/13 forbid any photograph or
- *   AI-generated image of a child, so the post shows its code-drawn art (see images.ts).
+ * - The supplied cover shows a child, against the package's own PART 9/13 rule; it is used
+ *   with the site owner's approval (22 Dec 2026, see images.ts).
  * - The closing block folds in the doc's NAP lines, as on the other posts, plus the PART 5
  *   conditional link to the visit-frequency article, which is now live.
  */

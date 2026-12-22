@@ -27,6 +27,7 @@ import blogGumDiseaseStagesImg from "@/assets/images/blog-gum-disease-stages-inf
 import blogToothReplacementCoverImg from "@/assets/images/blog-implants-dentures-bridges-cover.jpg";
 import blogToothReplacementFlowImg from "@/assets/images/blog-tooth-replacement-decision-flow.jpg";
 import blogBabyTeethSpaceImg from "@/assets/images/blog-baby-teeth-space-diagram.jpg";
+import blogChildVisitCoverImg from "@/assets/images/blog-childs-first-visit-cover.jpg";
 import blogCrownCoverImg from "@/assets/images/blog-filling-vs-crown-cover.jpg";
 import blogCrownScaleImg from "@/assets/images/blog-filling-or-crown-infographic.jpg";
 
@@ -251,10 +252,21 @@ export const images = {
     },
   },
   /*
-   * Child's first visit post: only the baby-teeth diagram is used. The package also supplied a
-   * photo-style cover of a child, held back because the package's own PART 9/13 rule forbids
-   * any photograph or AI-generated image of a child; the post shows its code-drawn art instead.
+   * Child's first visit post. The cover shows a child in a dental chair, which the package's
+   * PART 9/13 rule says not to use (no photo or AI-generated image of a child). It was first
+   * held back; the site owner then approved using it on 22 Dec 2026.
    */
+  blogChildVisitCover: {
+    src: blogChildVisitCoverImg,
+    alt: "A young child sitting on a parent's lap in a dental chair while a dentist shows the child a dental mirror, beside the title Your Child's First Dental Visit: What Actually Happens, and What Doesn't",
+    brief: "Cover banner: Your Child's First Dental Visit",
+    position: "0% 50%",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in the Your Child's First Dental Visit post package (zip, not stored in the repo); use approved by the site owner on 22 Dec 2026",
+      downloaded: "2026-12-21",
+    },
+  },
   blogBabyTeethSpace: {
     src: blogBabyTeethSpaceImg,
     alt: "Diagram showing how losing a baby tooth early lets neighboring teeth drift into the space",

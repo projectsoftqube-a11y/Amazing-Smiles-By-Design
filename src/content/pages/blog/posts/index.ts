@@ -34,6 +34,7 @@ export const posts = all.filter((post) => getRoute(post.meta.path)?.published ||
 /** Cover photos supplied in the post documents; a post without one shows its code-drawn art */
 export const postCovers: Partial<Record<string, SiteImage>> = {
   "when-do-you-need-a-dental-crown": images.blogCrownCover,
+  "childs-first-dental-visit": images.blogChildVisitCover,
   "implants-vs-dentures-vs-bridges": images.blogToothReplacementCover,
   "signs-of-gum-disease": images.blogGumDiseaseCover,
   "how-often-should-you-see-a-dentist": images.blogVisitFrequencyCover,
