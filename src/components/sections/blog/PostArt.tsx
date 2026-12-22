@@ -122,7 +122,34 @@ function Membership() {
   );
 }
 
-const ART = { veneers: Veneers, implant: Implant, emergency: Emergency, membership: Membership };
+function Family() {
+  return (
+    <svg viewBox="0 0 400 250" aria-hidden="true" focusable="false">
+      {/* An adult molar and a small baby molar side by side: a first visit, no people drawn */}
+      <circle cx="196" cy="122" r="96" fill={ICE} fillOpacity="0.45" />
+      <g transform="translate(160 118) scale(1.25)">
+        <path d={MOLAR} fill="#fff" stroke="#9fb3c6" strokeWidth="1.6" />
+      </g>
+      <g transform="translate(246 142) scale(0.78)">
+        <path d={MOLAR} fill="#fff" stroke={BLUE} strokeWidth="2.4" />
+      </g>
+      {/* Toothbrush */}
+      <g transform="translate(300 90) rotate(-32)">
+        <rect x="-6" y="-4" width="12" height="96" rx="6" fill={NAVY} />
+        <rect x="-10" y="-34" width="20" height="32" rx="6" fill={BLUE} />
+        {[-28, -20, -12].map((y) => (
+          <path key={y} d={`M-10 ${y}H-20`} stroke={ICE} strokeWidth="4" strokeLinecap="round" />
+        ))}
+      </g>
+      {/* Sparkles */}
+      <path d="M96 64l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z" fill={NAVY} />
+      <path d="M262 52l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z" fill={BLUE} />
+      <path d="M58 214H342" stroke={ICE} strokeWidth="6" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+const ART = { veneers: Veneers, implant: Implant, emergency: Emergency, membership: Membership, family: Family };
 
 export function PostArt({ name }: { name: PostArtName }) {
   const Art = ART[name];

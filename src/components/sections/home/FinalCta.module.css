@@ -57,6 +57,17 @@
   color: var(--slate-on-navy);
 }
 
+.body a {
+  color: var(--ice-300);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.body a:hover {
+  color: var(--white);
+}
+
 .side {
   display: grid;
   gap: var(--space-s);

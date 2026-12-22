@@ -7,6 +7,7 @@ import { contactLinks, practice } from "@/content/site";
 import { Accent } from "@/components/ui/Accent";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
+import { Rich } from "@/components/ui/Rich";
 import styles from "./FinalCta.module.css";
 
 type FinalCtaProps = {
@@ -74,7 +75,8 @@ export function FinalCta({
               </h2>
               {body ? (
                 <p className={styles.body} data-reveal="">
-                  {body}
+                  {/* Blog closings can carry an inline [label](/path) link */}
+                  {body.includes("](") ? <Rich text={body} /> : body}
                 </p>
               ) : null}
             </div>

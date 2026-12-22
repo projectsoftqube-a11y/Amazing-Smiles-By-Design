@@ -17,7 +17,7 @@ export type BlogBlock =
   | { kind: "figure"; image: keyof typeof images; caption?: string };
 
 /** Code-drawn cover art per post (components/sections/blog/PostArt); no stock or AI imagery */
-export type PostArt = "veneers" | "implant" | "emergency" | "membership";
+export type PostArt = "veneers" | "implant" | "emergency" | "membership" | "family";
 
 export type BlogPostContent = {
   slug: string;

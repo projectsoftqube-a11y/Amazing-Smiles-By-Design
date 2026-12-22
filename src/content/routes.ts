@@ -135,6 +135,9 @@ export const routes: RouteEntry[] = [
   r("/blog/how-often-should-you-see-a-dentist/", "Is Twice a Year Enough?", "content", true),
   r("/blog/signs-of-gum-disease/", "Signs of Gum Disease", "content", true),
   r("/blog/implants-vs-dentures-vs-bridges/", "Implants vs Dentures vs Bridges", "content", true),
+  r("/blog/childs-first-dental-visit/", "Your Child's First Dental Visit", "content", true),
+  // Dated 28 Dec 2026: flip to true on that day to put it live (blog list, sitemap and page).
+  r("/blog/when-do-you-need-a-dental-crown/", "When You Need a Crown", "content", false),
   // Legal (09). Every practice item is filled in (6 Oct 2026); the HIPAA notice PDF button
   // comes back when the practice sends its notice.
   r("/disclaimer/", "Disclaimer", "legal", true),

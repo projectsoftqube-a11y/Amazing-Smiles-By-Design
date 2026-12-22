@@ -26,6 +26,9 @@ import blogGumDiseaseCoverImg from "@/assets/images/blog-signs-of-gum-disease-co
 import blogGumDiseaseStagesImg from "@/assets/images/blog-gum-disease-stages-infographic.jpg";
 import blogToothReplacementCoverImg from "@/assets/images/blog-implants-dentures-bridges-cover.jpg";
 import blogToothReplacementFlowImg from "@/assets/images/blog-tooth-replacement-decision-flow.jpg";
+import blogBabyTeethSpaceImg from "@/assets/images/blog-baby-teeth-space-diagram.jpg";
+import blogCrownCoverImg from "@/assets/images/blog-filling-vs-crown-cover.jpg";
+import blogCrownScaleImg from "@/assets/images/blog-filling-or-crown-infographic.jpg";
 
 /**
  * Image registry. Every photo on the site is listed here with its source and licence,
@@ -245,6 +248,42 @@ export const images = {
       provider: "content-team",
       licence: "Supplied by the SEO team in the Implants vs Dentures vs Bridges post package (zip, not stored in the repo)",
       downloaded: "2026-12-16",
+    },
+  },
+  /*
+   * Child's first visit post: only the baby-teeth diagram is used. The package also supplied a
+   * photo-style cover of a child, held back because the package's own PART 9/13 rule forbids
+   * any photograph or AI-generated image of a child; the post shows its code-drawn art instead.
+   */
+  blogBabyTeethSpace: {
+    src: blogBabyTeethSpaceImg,
+    alt: "Diagram showing how losing a baby tooth early lets neighboring teeth drift into the space",
+    brief: "Diagram: why baby teeth hold space for the adult teeth",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in the Your Child's First Dental Visit post package (zip, not stored in the repo)",
+      downloaded: "2026-12-21",
+    },
+  },
+  blogCrownCover: {
+    src: blogCrownCoverImg,
+    alt: "Three model molars showing a small filling, a large filling and a crown, beside the title When a Filling Is No Longer Enough: How Dentists Decide You Need a Crown",
+    brief: "Cover banner: When a Filling Is No Longer Enough",
+    position: "0% 50%",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in the When a Filling Is No Longer Enough post package (zip, not stored in the repo)",
+      downloaded: "2026-12-21",
+    },
+  },
+  blogCrownScale: {
+    src: blogCrownScaleImg,
+    alt: "Scale showing when a filling may be enough, when an onlay is the middle ground, and when a tooth needs a crown",
+    brief: "Infographic: filling or crown, by how much tooth is left",
+    source: {
+      provider: "content-team",
+      licence: "Supplied by the SEO team in the When a Filling Is No Longer Enough post package (zip, not stored in the repo)",
+      downloaded: "2026-12-21",
     },
   },
   /*
